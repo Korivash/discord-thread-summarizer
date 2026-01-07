@@ -1,0 +1,25 @@
+{
+  "name": "discord-thread-summarizer",
+  "version": "1.0.0",
+  "description": "A Discord bot that summarizes long threads.",
+  "main": "src/index.py",
+  "scripts": {
+    "start": "python src/index.py",
+    "test": "pytest"
+  },
+  "dependencies": {
+    "discord.py": "^2.0",
+    "openai": "^0.27.0",
+    "psycopg2-binary": "^2.9",
+    "SQLAlchemy": "^1.4",
+    "python-dotenv": "^0.20",
+    "celery": "^5.2",
+    "redis": "^4.0"
+  },
+  "devDependencies": {
+    "pytest": "^7.0"
+  },
+  "engines": {
+    "python": "3.9"
+  }
+}
