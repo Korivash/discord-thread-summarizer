@@ -1,5 +1,7 @@
 # Discord Thread Summarizer
 
+> **Status: early prototype.** This repo is an experimental scaffold (it mixes Node.js and Python entry points and has not been tested end to end). It is not maintained or production-ready; treat it as a starting point. Issues and pull requests are welcome.
+
 A Discord bot that automatically summarizes long threads using the OpenAI GPT API.
 
 ## Setup
